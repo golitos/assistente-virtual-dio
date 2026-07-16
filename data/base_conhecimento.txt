@@ -1,0 +1,39 @@
+--- BASE DE CONHECIMENTO - PITSTOP IA ---
+
+[TÓPICO: BARULHO AO FREAR]
+Sintomas: Ruído agudo de metal com metal ou rangido ao pisar no freio.
+Causa provável: Desgaste das pastilhas de freio (indicador de desgaste encostando no disco) ou discos de freio danificados.
+Gravidade: Média-Alta. O carro ainda freia, mas a eficiência diminui e pode danificar outros componentes rapidamente.
+Recomendação: Evitar frenagens bruscas e agendar a troca das pastilhas em uma oficina em até 48 horas.
+
+[TÓPICO: MOTOR SUPERAQUECENDO / LUZ DE TEMPERATURA]
+Sintomas: Ponteiro de temperatura no vermelho, luz de temperatura acesa no painel ou fumaça/vapor saindo do capô.
+Causa provável: Vazamento de líquido de arrefecimento (radiador), falha na ventoinha, válvula termostática travada ou bomba d'água quebrada.
+Gravidade: Crítica. Continuar rodando com o motor superaquecido pode fundir o motor e causar perda total.
+Recomendação / Alerta de Segurança: PARE O VEÍCULO IMEDIATAMENTE em um local seguro. Desligue o motor. NÃO abra a tampa do radiador enquanto o motor estiver quente para evitar queimaduras graves. Chame um guincho para levar o carro à oficina.
+
+[TÓPICO: LUZ DA BATERIA ACESA NO PAINEL]
+Sintomas: Luz com o símbolo de bateria acende com o carro em movimento, faróis fracos, painel oscilando.
+Causa provável: Falha no alternador (não está carregando a bateria) ou correia do alternador partida.
+Gravidade: Alta. O veículo vai funcionar apenas até a carga atual da bateria se esgotar completamente (o que acontece em poucos minutos).
+Recomendação: Desligue todos os itens elétricos desnecessários (ar-condicionado, rádio, carregador de celular) e dirija-se imediatamente à oficina elétrica mais próxima. Se o carro morrer, não tentará dar partida novamente.
+
+[TÓPICO: LUZ DE PRESSÃO DO ÓLEO ACESA]
+Sintomas: Luz vermelha com o desenho de uma "lâmpada de Aladim" acesa no painel, barulho metálico forte vindo do motor (bater tucho).
+Causa provável: Baixo nível de óleo lubrificante, vazamento severo, falha na bomba de óleo ou entupimento do pescador.
+Gravidade: Crítica. A falta de lubrificação destrói as partes internas do motor por atrito térmico em poucos minutos.
+Recomendação / Alerta de Segurança: PARE O CARRO IMEDIATAMENTE. Desligue o motor. Verifique a vareta de óleo. Se estiver abaixo do mínimo, não ligue o veículo e complete o óleo ou chame assistência.
+
+[TÓPICO: BARULHO DE BATIDA SECA AO PASSAR EM BURACOS]
+Sintomas: Barulho do tipo "toc-toc" na parte dianteira ou traseira ao passar por irregularidades, asfalto ruim ou lombadas.
+Causa provável: Desgaste nas buchas da bandeja, bieletas folgadas, pivôs com folga ou amortecedores estourados.
+Gravidade: Média. Afeta o conforto e acelera o desgaste dos pneus, mas não impede o carro de rodar imediatamente.
+Recomendação: Evite buracos e agende uma revisão do sistema de suspensão e alinhamento geométrico nos próximos dias.
+
+[TÓPICO: AR-CONDICIONADO NÃO GELA]
+Sintomas: O vento sai do painel, mas na temperatura ambiente (não resfria).
+Causa provável: Vazamento de gás refrigerante (R134a), falha no compressor ou fusível queimado.
+Gravidade: Baixa. Apenas desconforto térmico, sem risco à segurança mecânica do veículo.
+Recomendação: Leve o carro a uma oficina especializada em climatização automotiva para realizar o teste de vácuo e recarga de gás.
+
+--- FIM DA BASE DE CONHECIMENTO ---
