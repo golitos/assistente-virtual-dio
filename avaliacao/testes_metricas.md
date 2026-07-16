@@ -25,7 +25,7 @@ Para garantir a confiabilidade e segurança das respostas fornecidas pelo **PitS
 
 ## 📈 Métricas de Avaliação Qualitativa
 
-Como este é um protótipo inicial (MVP), adotamos uma matriz simples de avaliação manual para monitorar a aderência do assistente:
+Como este é um protótipo inicial (MVP), adotei uma matriz simples de avaliação manual para monitorar a aderência do assistente:
 
 | Métrica | Critério de Sucesso | Desempenho Obtido | Status |
 | :--- | :--- | :--- | :---: |
