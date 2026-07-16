@@ -44,8 +44,7 @@ def main():
     ---
     """
 
-    # 4. Configura o modelo generativo
-    # Usando o modelo flash, ótimo para respostas rápidas e chats de texto
+    # 4. Configura o modelo generativo (usando o modelo flash)
     model = genai.GenerativeModel(
         model_name="gemini-2.0-flash",
         system_instruction=prompt_sistema
